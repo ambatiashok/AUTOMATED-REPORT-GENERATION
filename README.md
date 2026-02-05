@@ -158,3 +158,5 @@ visualization skills.
 
 OUTPUT:
 
+<img width="1440" height="900" alt="Image" src="https://github.com/user-attachments/assets/6b91ad5b-fa20-488e-8cb7-65191e682d9f" />
+
